@@ -1,0 +1,16 @@
+# --- Pipeline outputs, written to the repository root by scripts A-D ---
+# Listed by name: deps/*.mat are required data and must stay tracked.
+/SaO2.mat
+/RoR.mat
+/dermisProps.mat
+/Mfrac.mat
+/calib.mat
+
+# --- MATLAB editor autosave and backup files ---
+*.asv
+*.m~
+
+# --- Local tooling and OS files ---
+.claude/
+.DS_Store
+Thumbs.db
