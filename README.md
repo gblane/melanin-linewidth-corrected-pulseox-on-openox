@@ -338,6 +338,6 @@ Restricted Health Data License 1.5.0.
 
 ---
 
-This readme and function headers were drafted Claude Opus 5 and proofed by the human authors. The code including its algorithms and analysis are the responsibility of the human authors alone.
+This readme and function headers were drafted by Claude Opus 5 and proofed by the human authors. The code including its algorithms and analysis are the responsibility of the human authors alone.
 
-Giles Blaney, PhD
+Giles Blaney, PhD and Jodee Frias
