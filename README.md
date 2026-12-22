@@ -11,10 +11,10 @@ scripts read.
 ## How to cite
 
 If you use this code, please cite the following work. The manuscript is in
-preparation, and this section will give the full reference when it is published.
+revision, and this section will give the full reference when it is published.
 
 - Blaney, G., Frias, J., Durbha, R., Fantini, S., & Koomson, V. Melanin- and
-  linewidth-corrected pulse-oximetry. Manuscript in preparation (2026).
+  linewidth-corrected pulse oximetry. Manuscript in revision (2026).
 
 ## What you need
 
